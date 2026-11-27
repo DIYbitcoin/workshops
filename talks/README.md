@@ -17,13 +17,13 @@
 - 🇰🇷 **DIY Airgapped Silent Payments**, bitcoin++ Seoul, privacy
   edition, 6 November 2026: sending and receiving silent payments with
   DIY signers and Sparrow.
-  [📑 Slides (PowerPoint)](https://btcpp.nyc3.digitaloceanspaces.com/seoul/presentations/diyairgappedsilentpayments-1795759609675506191-9e133ea87713.pptx)
+  [📑 Slides (PDF)](slides/diy-airgapped-silent-payments-btcpp-seoul-2026.pdf)
   · [▶️ Recording](https://btcpp.dev/watch/cf3b8ec0-6ad0-4f0c-a59a-b17ce478359c)
   · [📅 Schedule](https://btcpp.dev/seoul#seoul_airgapped_6994)
   · [📸 Photos](../past-workshops/seoul-btcpp-2026/)
 - 🇨🇦 **DIY Bitcoin Ecosystem**, bitcoin++ Toronto, consensus edition,
   23 July 2026.
-  [📑 Slides (PowerPoint)](https://btcpp.nyc3.digitaloceanspaces.com/toronto/presentations/diybitcoinecosystem-1785288142029683363-a15ea8b730d6.pptx)
+  [📑 Slides (PDF)](slides/diy-bitcoin-ecosystem-btcpp-toronto-2026.pdf)
   · [▶️ YouTube](https://www.youtube.com/watch?v=hSUwjA8oK5g)
   · [📅 Schedule](https://btcpp.dev/toronto#toronto_bitcoin_79b4)
   · [📸 Photos](../past-workshops/toronto-btcpp-2026/)
