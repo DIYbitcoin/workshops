@@ -41,6 +41,11 @@ device.
   every signer with its boards, code, Telegram chat, simulator and where
   to buy, for attendees picking their first board.
 
+## 🎤 Talks
+
+Every talk we've given, with its slides and recording:
+[Talks](talks/)
+
 ## 📸 Workshops and talks
 
 Photos, posts and event pages from every workshop and talk we've run,
