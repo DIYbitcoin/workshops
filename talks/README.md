@@ -21,10 +21,9 @@
   · [▶️ Recording](https://btcpp.dev/watch/cf3b8ec0-6ad0-4f0c-a59a-b17ce478359c)
   · [📅 Schedule](https://btcpp.dev/seoul#seoul_airgapped_6994)
   · [📸 Photos](../past-workshops/seoul-btcpp-2026/)
-- 🇨🇦 **DIY bitcoin ecosystem**, bitcoin++ Toronto, consensus edition,
+- 🇨🇦 **DIY Bitcoin Ecosystem**, bitcoin++ Toronto, consensus edition,
   23 July 2026.
   [📑 Slides (PowerPoint)](https://btcpp.nyc3.digitaloceanspaces.com/toronto/presentations/diybitcoinecosystem-1785288142029683363-a15ea8b730d6.pptx)
   · [▶️ YouTube](https://www.youtube.com/watch?v=hSUwjA8oK5g)
   · [📅 Schedule](https://btcpp.dev/toronto#toronto_bitcoin_79b4)
-
-All our bitcoin++ sessions: [btcpp.dev/whois/kkdao/archive](https://btcpp.dev/whois/kkdao/archive)
+  · [📸 Photos](../past-workshops/toronto-btcpp-2026/)
