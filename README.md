@@ -1,6 +1,6 @@
 # 🛠️ DIY bitcoin workshops
 
-Hands on guides from the workshops we run. Use them to follow along, or to
+Hands on workshop guides. Use them to follow along, or to
 run the same workshop yourself.
 
 ## 🗝️ Main activity
@@ -34,19 +34,13 @@ device.
 
 - 💳 [Flashing javacards](https://diybitcoin.github.io/guides/javacards/): how to put SeedKeeper onto the quiz
   cards.
-- 📟 [DIY signers](https://diybitcoin.github.io/guides/signers/): flash
-  SeedSigner, Kern or KISS Signer onto the Waveshare 3.5 inch board, the
-  board the quiz winners take home.
-- 🗂️ [All DIY signers](https://diybitcoin.github.io/guides/signers-list/):
-  every signer with its boards, code, Telegram chat, simulator and where
-  to buy, for attendees picking their first board.
+- 📟 [DIY signers](https://diybitcoin.github.io/guides/signers/): flash SeedSigner, Kern or KISS Signer onto the Waveshare 3.5 inch board.
+- 🗂️ [All DIY signers](https://diybitcoin.github.io/guides/signers-list/): every signer with its boards, code, Telegram chat, simulator and where to buy.
 
 ## 🎤 Talks
 
-Every talk we've given, with its slides and recording:
-[Talks](talks/)
+Every talk given: [Talks](talks/)
 
-## 📸 Workshops and talks
+## 📸 Workshops
 
-Photos, posts and event pages from every workshop and talk we've run,
-and the ones coming up: [Workshops and talks](past-workshops/)
+Proof of work from workshops and talks: [Workshops](past-workshops/)

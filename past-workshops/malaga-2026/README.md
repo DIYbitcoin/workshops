@@ -2,7 +2,7 @@
 
 💳 Attendees used SeedKeeper on J3H145 javacards with the SeedKeeper
 phone app, in a game to win a device.
-[Workshop games](../../games/) · [🎁 What we gave away](giveaways.md)
+[Workshop games](../../games/) · [🎁 What was given away](giveaways.md)
 
 ![The Malaga workshop](photos/workshop-1.jpg)
 
