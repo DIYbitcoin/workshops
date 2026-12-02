@@ -4,6 +4,11 @@
 28 November 2026, at a moon viewing meetup for people building
 something with bitcoin.
 
+![The room at Tokyo Bitcoin Base during the moon viewing meetup](photos/workshop-1.jpg)
+
+![Attendees around the table of DIY signers at Tokyo Bitcoin Base](photos/workshop-2.jpg)
+
 ![The poster for the moon viewing meetup at Tokyo Bitcoin Base](photos/poster.jpg)
 
 📅 [Event page on Luma](https://luma.com/d67mvqbg)
+· 🐦 [Post about the workshop on X](https://x.com/icchinakka/status/2126634101298073922)

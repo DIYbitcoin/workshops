@@ -1,12 +1,9 @@
 # 📸 Workshops and talks
 
-## 📅 Coming up
-
-- 🇯🇵 [Tokyo Bitcoin Base, November 2026](tokyo-tbb-2026/)
-- 🇯🇵 [Bitcoin Security Mini Conference, November 2026](tokyo-security-conference-2026/): talk
-
 ## ✅ Done
 
+- 🇯🇵 [Bitcoin Security Mini Conference, November 2026](tokyo-security-conference-2026/): talk
+- 🇯🇵 [Tokyo Bitcoin Base, November 2026](tokyo-tbb-2026/)
 - 🇰🇷 [Busan, November 2026](busan-2026/)
 - 🇰🇷 [Bitcoin Center Seoul, November 2026](seoul-bitcoin-center-2026/)
 - 🇰🇷 [Bitcoin Korea Conference, November 2026](seoul-bitcoin-korea-2026/): talk
