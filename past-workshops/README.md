@@ -2,6 +2,7 @@
 
 ## ✅ Done
 
+- 🇯🇵 [Japan Bitcoin Industry, November 2026](japan-bitcoin-industry-2026/)
 - 🇯🇵 [Bitcoin Security Mini Conference, November 2026](tokyo-security-conference-2026/): talk
 - 🇯🇵 [Tokyo Bitcoin Base, November 2026](tokyo-tbb-2026/)
 - 🇰🇷 [Busan, November 2026](busan-2026/)
