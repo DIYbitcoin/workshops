@@ -8,6 +8,8 @@ something with bitcoin.
 
 ![Attendees around the table of DIY signers at Tokyo Bitcoin Base](photos/workshop-2.jpg)
 
+![The group at the Tokyo Bitcoin Base workshop](photos/group.jpg)
+
 ![The poster for the moon viewing meetup at Tokyo Bitcoin Base](photos/poster.jpg)
 
 📅 [Event page on Luma](https://luma.com/d67mvqbg)
