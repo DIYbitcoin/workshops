@@ -14,3 +14,4 @@ something with bitcoin.
 
 📅 [Event page on Luma](https://luma.com/d67mvqbg)
 · 🐦 [Post about the workshop on X](https://x.com/icchinakka/status/2126634101298073922)
+· 🐦 [Tokyo Bitcoin Base post on X](https://x.com/TBB_EN/status/2129934983154565307)
